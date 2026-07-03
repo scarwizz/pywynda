@@ -1,16 +1,22 @@
 [project]
 name = "pywynda"
 version = "0.1.0"
-description = "Add your description here"
+description = "A zero-optimization, online streaming adaptive observer for nonlinear dynamical systems"
 readme = "README.md"
 authors = [
-    { name = "scarwizz", email = "iarpitsingh.bms@gmail.com" }
+    { name = "Arpit Singh", email = "iarpitsingh.bms@gmail.com" }
 ]
-requires-python = ">=3.13"
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
 dependencies = [
     "numpy>=2.5.0",
-    "pytest>=9.1.1",
     "scipy>=1.18.0",
+    "matplotlib>=3.8.0",
 ]
 
 [build-system]
